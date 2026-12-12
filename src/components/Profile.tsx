@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Reveal } from "@/components/reveal";
 import { SectionHeader } from "@/components/SectionHeader";
+import { doctor } from "@/lib/site";
 
 type ProfileProps = {
   id?: string;
@@ -53,8 +54,10 @@ export function Profile({
           <SectionHeader eyebrow={eyebrow} title={title} description={description} />
 
           <div className="mt-6 rounded-[2rem] border border-white bg-white p-6 shadow-soft md:p-8">
-            <h2 className="font-display text-4xl text-ink">{name}</h2>
-            <p className="mt-2 text-lg font-medium text-brand-700">{specialty}</p>
+            <h2 className="font-display text-4xl text-ink">{doctor.fullName}</h2>
+            <p className="mt-2 text-lg font-medium text-brand-700">
+              {doctor.roleTitle} · Regd. No.: {doctor.registrationNumber}
+            </p>
 
             <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               <div className="col-span-1 rounded-[1.5rem] border-l-4 border-accent-500 bg-gradient-to-br from-white to-brand-50 px-5 py-5 shadow-sm sm:col-span-2 lg:col-span-3">
@@ -82,6 +85,7 @@ export function Profile({
               <div className="rounded-[1.5rem] border border-line bg-white px-5 py-5 shadow-sm sm:col-span-1 lg:col-span-2">
                 <p className="text-xs font-bold uppercase tracking-widest text-brand-700">Current Practice</p>
                 <p className="mt-2 text-xl font-bold text-ink">{location}</p>
+                <p className="mt-1 text-xs leading-5 text-muted">{doctor.hospital.addressLine}</p>
               </div>
             </div>
 

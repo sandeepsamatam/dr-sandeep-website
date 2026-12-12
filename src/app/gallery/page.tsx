@@ -27,7 +27,7 @@ export default function GalleryPage() {
           id="gallery-main"
           eyebrow="Clinical Visuals"
           title="Consultation and procedure visuals that reflect the doctor's core expertise"
-          description="A look inside the clinical environment, patient consultations, imaging review, and advanced procedure-focused care provided at Q1 Hospitals, Visakhapatnam."
+          description="A look inside the clinical environment, patient consultations, imaging review, and advanced procedure-focused care provided at HCG Hospital, Visakhapatnam."
           images={galleryImages}
         />
 

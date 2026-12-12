@@ -36,8 +36,9 @@ export function Contact({
                   <Image src={doctor.profileImage} alt={doctor.name} fill className="object-cover object-top" sizes="64px" />
                 </div>
                 <div>
-                  <p className="text-lg font-bold text-ink">{doctor.name}</p>
-                  <p className="text-sm font-semibold text-brand-700">{doctor.specialty}</p>
+                  <p className="text-lg font-bold text-ink">{doctor.fullName}</p>
+                  <p className="text-sm font-semibold text-brand-700">{doctor.roleTitle}</p>
+                  <p className="mt-0.5 text-xs text-muted">Regd. No.: {doctor.registrationNumber}</p>
                 </div>
               </div>
 
@@ -49,8 +50,23 @@ export function Contact({
               </div>
 
               <div className="rounded-[1.5rem] border border-brand-100 bg-brand-50/70 p-4">
-                <p className="text-xs uppercase tracking-[0.22em] text-brand-700">Hospital</p>
-                <p className="mt-2 text-lg font-semibold text-ink sm:text-xl">{doctor.location}</p>
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <p className="text-xs uppercase tracking-[0.22em] text-brand-700">Hospital</p>
+                    <p className="mt-2 text-lg font-semibold text-ink sm:text-xl">{doctor.hospital.name}</p>
+                    <p className="text-xs font-medium text-brand-700">({doctor.hospital.unit})</p>
+                    <p className="mt-1.5 text-sm leading-6 text-muted">{doctor.hospital.addressLine}</p>
+                  </div>
+                  <div className="shrink-0 rounded-xl border border-white bg-white px-2.5 py-2 shadow-sm">
+                    <Image
+                      src={doctor.hospital.logo}
+                      alt="HCG Hospitals"
+                      width={76}
+                      height={52}
+                      className="h-10 w-auto object-contain"
+                    />
+                  </div>
+                </div>
               </div>
 
               <div className="rounded-[1.5rem] border border-line bg-slate-50 p-4">

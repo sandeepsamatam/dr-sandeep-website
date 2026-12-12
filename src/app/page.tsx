@@ -1,9 +1,9 @@
-import Script from "next/script";
 import { About } from "@/components/About";
 import { Contact } from "@/components/Contact";
 import { FAQ } from "@/components/FAQ";
 import { Gallery } from "@/components/Gallery";
 import { Hero } from "@/components/Hero";
+import { HospitalAffiliationBanner } from "@/components/HospitalAffiliationBanner";
 import { PageShell } from "@/components/PageShell";
 import { Profile } from "@/components/Profile";
 import { Services } from "@/components/Services";
@@ -31,20 +31,38 @@ const physicianSchema = {
   "@context": "https://schema.org",
   "@type": "Physician",
   name: doctor.name,
+  alternateName: doctor.fullName,
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.drsandeepkanugula.com",
   medicalSpecialty: "Orthopedic",
   telephone: doctor.phoneDisplay,
   email: doctor.email,
   areaServed: [doctor.city, doctor.regionAlias],
   description:
-    "AIIMS-trained orthopaedic specialist with advanced training from NIMS Hyderabad and Ganga Hospital, Coimbatore, offering arthroscopy, sports injury care, robotic joint replacement, and paediatric orthopaedic treatment in Visakhapatnam.",
+    "AIIMS-trained senior consultant orthopaedic surgeon at HCG Hospital, Visakhapatnam with advanced training from NIMS Hyderabad and Ganga Hospital, Coimbatore, offering arthroscopy, sports injury care, robotic joint replacement, and paediatric orthopaedic treatment.",
   availableLanguage: ["English", "Telugu", "Hindi"],
+  identifier: {
+    "@type": "PropertyValue",
+    name: "APMC Registration Number",
+    value: "71153"
+  },
   sameAs: socialLinks
     .filter((link) => !link.href.startsWith("#") && !link.href.startsWith("/"))
     .map((link) => link.href),
   worksFor: {
     "@type": "Hospital",
-    name: "Q1 Hospitals"
+    name: doctor.hospital.name,
+    parentOrganization: {
+      "@type": "Organization",
+      name: "HealthCare Global Enterprises Ltd."
+    },
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Arilova Health City, Chinagadhili",
+      addressLocality: doctor.city,
+      addressRegion: "Andhra Pradesh",
+      postalCode: "530040",
+      addressCountry: "IN"
+    }
   },
   alumniOf: [
     {
@@ -58,8 +76,10 @@ const physicianSchema = {
   ],
   address: {
     "@type": "PostalAddress",
+    streetAddress: "Arilova Health City, Chinagadhili",
     addressLocality: doctor.city,
     addressRegion: "Andhra Pradesh",
+    postalCode: "530040",
     addressCountry: "IN"
   },
   availableService: services.map((service) => ({
@@ -91,12 +111,16 @@ const aboutSnapshot = [
 export default function Home() {
   return (
     <>
-      <Script id="physician-schema" type="application/ld+json">
-        {JSON.stringify(physicianSchema)}
-      </Script>
-      <Script id="faq-schema" type="application/ld+json">
-        {JSON.stringify(faqSchema)}
-      </Script>
+      <script
+        id="physician-schema"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(physicianSchema) }}
+      />
+      <script
+        id="faq-schema"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
 
       <PageShell home>
         <main id="home">
@@ -104,7 +128,7 @@ export default function Home() {
             id="home"
             badge={topTrustBadge}
             title="Advanced Orthopaedic Care in Visakhapatnam"
-            description="AIIMS-trained orthopaedic specialist with advanced training from NIMS Hyderabad and Ganga Hospital, Coimbatore, focused on arthroscopy, sports injuries, robotic joint replacement, and paediatric orthopaedics in Visakhapatnam."
+            description="AIIMS-trained orthopaedic specialist with advanced training from NIMS Hyderabad and Ganga Hospital, Coimbatore, focused on arthroscopy, sports injuries, robotic joint replacement, and paediatric orthopaedics at HCG Hospital, Visakhapatnam."
             highlights={heroHighlights}
             imageSrc={doctor.heroImage}
             imageAlt="AIIMS-trained orthopaedic doctor in Visakhapatnam during consultation"
@@ -117,6 +141,8 @@ export default function Home() {
             }}
             largeHeading
           />
+
+          <HospitalAffiliationBanner />
 
           <About
             id="about"

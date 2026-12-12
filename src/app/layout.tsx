@@ -17,7 +17,7 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.com"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.drsandeepkanugula.com"),
   title: "Orthopaedic Doctor in Visakhapatnam | Dr. Sandeep Kanugula",
   description:
     "AIIMS-trained orthopaedic surgeon in Visakhapatnam with advanced training from NIMS Hyderabad and Ganga Hospital, Coimbatore, offering arthroscopy, sports injury care, robotic joint replacement, and paediatric orthopaedics.",

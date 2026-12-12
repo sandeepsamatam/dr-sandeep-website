@@ -1,9 +1,19 @@
 export const doctor = {
   name: "Dr. Sandeep Kanugula",
+  fullName: "Dr. Sandeep Kumar Kanugula",
   specialty: "Orthopaedic Surgeon",
+  roleTitle: "Senior Consultant Orthopaedic Surgeon",
+  registrationNumber: "APMC 71153",
   city: "Visakhapatnam",
   regionAlias: "Vizag",
-  location: "Q1 Hospitals, Visakhapatnam",
+  location: "HCG Hospital, Visakhapatnam",
+  hospital: {
+    name: "HCG Hospital",
+    unit: "A Unit of HealthCare Global Enterprises Ltd.",
+    addressLine: "Arilova Health City, Chinagadhili, Visakhapatnam, Andhra Pradesh - 530040",
+    shortLocation: "HCG Hospital, Arilova Health City, Visakhapatnam",
+    logo: "/images/hcg-hospitals-logo.svg"
+  },
   phoneDisplay: "+91 97031 43231",
   phoneLink: "tel:+919703143231",
   whatsappLink: "https://wa.me/919703143231?text=Hello%20Doctor",
@@ -19,7 +29,7 @@ export const heroHighlights = [
   "Senior Residency - AIIMS, New Delhi",
   "MS Orthopaedics - NIMS, Hyderabad",
   "Fellowship - Ganga Hospital, Coimbatore",
-  "Q1 Hospitals, Visakhapatnam"
+  "HCG Hospital, Visakhapatnam"
 ];
 
 export const aboutPoints = [
@@ -29,18 +39,19 @@ export const aboutPoints = [
 ];
 
 export const credentials = [
-  "MS Orthopaedics - NIMS Hyderabad",
-  "Senior Residency - AIIMS Delhi",
-  "Fellowship - Ganga Hospital, Coimbatore"
+  "MS Orthopaedics (NIMS, Hyderabad), MRCS (UK), MNAMS",
+  "Senior Residency Ortho (AIIMS, New Delhi)",
+  "Fellowships in Arthroscopy & Sports Injuries, Pelvi-Acetabular Surgery & Joint Replacement (Ganga Hospital, Coimbatore)"
 ];
 
 export const specializations = [
-  "Arthroscopy (Key Hole) & Sports Injuries",
-  "Robotic Joint Replacement",
-  "Paediatric Orthopaedics",
-  "Hand Surgery",
-  "Foot and Ankle Surgery",
+  "Robotic & Revision Joint Replacement Surgery",
+  "Arthroscopy (Keyhole Surgery) & Sports Injuries",
   "Pelvi-Acetabular Surgery",
+  "Paediatric Orthopaedics & Hip Preservation",
+  "Ilizarov & Limb Reconstruction Surgery",
+  "Foot and Ankle Surgery",
+  "Hand Surgery",
   "Complex Trauma & Fractures"
 ];
 

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { SmartLink } from "@/components/SmartLink";
 import { doctor, socialLinks } from "@/lib/site";
 
@@ -43,13 +44,31 @@ export function SiteFooter() {
       <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="font-display text-3xl text-ink">{doctor.name}</p>
-            <p className="mt-2 text-sm font-medium uppercase tracking-[0.24em] text-brand-700">
-              Orthopaedic Specialist in Visakhapatnam
-            </p>
+            <div className="flex flex-wrap items-center gap-4">
+              <div>
+                <p className="font-display text-3xl text-ink">{doctor.fullName}</p>
+                <p className="mt-1 text-sm font-medium uppercase tracking-[0.22em] text-brand-700">
+                  {doctor.roleTitle} · Regd. No.: {doctor.registrationNumber}
+                </p>
+              </div>
+              <div className="rounded-xl border border-brand-100 bg-white px-3 py-2 shadow-sm">
+                <Image
+                  src={doctor.hospital.logo}
+                  alt="HCG Hospitals official logo"
+                  width={88}
+                  height={60}
+                  className="h-10 w-auto object-contain"
+                />
+              </div>
+            </div>
             <div className="mt-5 space-y-2 text-sm leading-7 text-muted">
-              <p><strong>Primary Location:</strong> Q1 Hospitals, Visakhapatnam</p>
-              <p><strong>Areas Served:</strong> MVP Colony, Gajuwaka, Madhurawada, Seethammadhara, Vizag</p>
+              <p>
+                <strong>Primary Location:</strong> {doctor.hospital.name} ({doctor.hospital.unit})
+              </p>
+              <p>
+                <strong>Hospital Address:</strong> {doctor.hospital.addressLine}
+              </p>
+              <p><strong>Areas Served:</strong> MVP Colony, Gajuwaka, Madhurawada, Seethammadhara, Arilova, Chinagadhili, Vizag</p>
               <p>{doctor.phoneDisplay}</p>
               <p>{doctor.email}</p>
               <p>Trusted premium orthopaedic care in Visakhapatnam</p>

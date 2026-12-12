@@ -62,7 +62,7 @@ export const aboutPageHighlights = [
   "AIIMS New Delhi training exposure",
   "Nizam's Institute of Medical Sciences, Hyderabad",
   "Ganga Medical Centre & Hospital, Coimbatore",
-  "Q1 Hospitals, Visakhapatnam"
+  "HCG Hospital, Visakhapatnam"
 ];
 
 export const aboutSnapshot = [
@@ -150,7 +150,7 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
       "Arthroscopy-driven sports injury care",
       "ACL, ligament, and meniscus evaluation",
       "Return-to-sport recovery planning",
-      "Q1 Hospitals, Visakhapatnam"
+      "HCG Hospital, Visakhapatnam"
     ],
     overviewTitle: "Focused sports injury care with strong arthroscopy-led planning",
     overviewDescription:
@@ -166,7 +166,7 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
       { label: "Primary Focus", value: "ACL, ligament, and meniscus care" },
       { label: "Technique", value: "Arthroscopy and minimally invasive planning" },
       { label: "Rehab Goal", value: "Stable return to work, play, and training" },
-      { label: "Hospital", value: "Q1 Hospitals, Visakhapatnam" }
+      { label: "Hospital", value: "HCG Hospital, Visakhapatnam" }
     ],
     featuredCards: [
       {
@@ -272,7 +272,7 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
       { label: "Procedure Style", value: "Minimally invasive key-hole surgery" },
       { label: "Primary Joints", value: "Knee and shoulder" },
       { label: "Linked Expertise", value: "Sports injury treatment" },
-      { label: "Current Practice", value: "Q1 Hospitals, Visakhapatnam" }
+      { label: "Current Practice", value: "HCG Hospital, Visakhapatnam" }
     ],
     featuredCards: [
       {
@@ -379,7 +379,7 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
       { label: "Primary Procedures", value: "Robotic knee and hip replacement" },
       { label: "Joint Focus", value: "Knee, hip, and advanced reconstruction care" },
       { label: "Planning Goal", value: "Precision, balance, and recovery clarity" },
-      { label: "Hospital", value: "Q1 Hospitals, Visakhapatnam" }
+      { label: "Hospital", value: "HCG Hospital, Visakhapatnam" }
     ],
     featuredCards: [
       {
@@ -486,7 +486,7 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
       { label: "Paediatric Focus", value: "Clubfoot, deformity, trauma, and gait concerns" },
       { label: "Exposure", value: "BIRRD Hospital Tirupati" },
       { label: "Procedure Scope", value: "Correction, support, and limb alignment planning" },
-      { label: "Current Practice", value: "Q1 Hospitals, Visakhapatnam" }
+      { label: "Current Practice", value: "HCG Hospital, Visakhapatnam" }
     ],
     featuredCards: [
       {
@@ -591,7 +591,7 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
       { label: "Condition Focus", value: "Clubfoot and CTEV" },
       { label: "Paediatric Context", value: "Growth, gait, and long-term function" },
       { label: "Exposure", value: "BIRRD Hospital Tirupati" },
-      { label: "Consultation", value: "Q1 Hospitals, Visakhapatnam" }
+      { label: "Consultation", value: "HCG Hospital, Visakhapatnam" }
     ],
     featuredCards: [
       {
@@ -802,7 +802,7 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
       { label: "Symptoms", value: "Pain, swelling, stiffness, instability" },
       { label: "Primary Routes", value: "Arthroscopy and robotic replacement" },
       { label: "Linked Expertise", value: "Sports injury and joint care" },
-      { label: "Booking", value: "Q1 Hospitals, Visakhapatnam" }
+      { label: "Booking", value: "HCG Hospital, Visakhapatnam" }
     ],
     featuredCards: [
       {
@@ -909,7 +909,7 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
       { label: "Primary Focus", value: "Advanced hip pain and degeneration" },
       { label: "Procedure Path", value: "Robotic hip replacement planning" },
       { label: "Goal", value: "Pain relief and mobility restoration" },
-      { label: "Hospital", value: "Q1 Hospitals, Visakhapatnam" }
+      { label: "Hospital", value: "HCG Hospital, Visakhapatnam" }
     ],
     featuredCards: [
       {
